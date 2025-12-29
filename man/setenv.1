@@ -1,0 +1,35 @@
+.TH SETENV 1 "December 2025" "OShell 1.0" "OShell Built-in Commands"
+.SH NAME
+setenv \- set or update an environment variable
+.SH SYNOPSIS
+.B setenv
+.I NAME VALUE
+.SH DESCRIPTION
+The
+.B setenv
+builtin sets or updates an environment variable. If the variable already exists,
+its value is replaced with the new value.
+.PP
+This command requires exactly two arguments: the variable name and its value.
+.SH ARGUMENTS
+.TP
+.I NAME
+The name of the environment variable to set.
+.TP
+.I VALUE
+The value to assign to the environment variable.
+.SH EXAMPLES
+Set the NAME variable to "Girum":
+.RS
+.nf
+$ setenv NAME Girum
+$ echo $NAME
+Girum
+.fi
+.RE
+.SH EXIT STATUS
+Returns 0 on success, 1 on error (e.g., wrong number of arguments or system error).
+.SH SEE ALSO
+.BR oshell (1),
+.BR env (1),
+.BR unsetenv (1)

@@ -1,0 +1,70 @@
+.TH CD 1 "December 2025" "OShell 1.0" "OShell Built-in Commands"
+.SH NAME
+cd \- change the current directory
+.SH SYNOPSIS
+.B cd
+[\fIDIRECTORY\fR]
+.SH DESCRIPTION
+The
+.B cd
+builtin changes the current working directory of the shell process to
+.IR DIRECTORY .
+The PWD and OLDPWD environment variables are updated after each directory change.
+.PP
+If no directory is specified, the command changes to the home directory ($HOME).
+.PP
+Special arguments:
+.RS
+.TP
+.B \-
+Changes to the previous working directory ($OLDPWD) and prints the new
+working directory to standard output.
+.TP
+.B \-\-
+Changes to the previous working directory ($OLDPWD) without printing
+the new directory.
+.RE
+.SH ENVIRONMENT
+.TP
+.B HOME
+The default directory when no argument is given.
+.TP
+.B PWD
+Set to the new working directory after a successful directory change.
+.TP
+.B OLDPWD
+Set to the previous working directory after each directory change.
+.SH EXAMPLES
+Change to /usr/bin:
+.RS
+.nf
+$ cd /usr/bin
+.fi
+.RE
+.PP
+Change to home directory:
+.RS
+.nf
+$ cd
+.fi
+.RE
+.PP
+Change to previous directory and print it:
+.RS
+.nf
+$ cd \-
+/home/user
+.fi
+.RE
+.PP
+Change to previous directory without printing:
+.RS
+.nf
+$ cd \-\-
+.fi
+.RE
+.SH EXIT STATUS
+Returns 0 on success, 1 on error (e.g., directory doesn't exist or too many arguments).
+.SH SEE ALSO
+.BR oshell (1),
+.BR pwd (1)

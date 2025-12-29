@@ -1,0 +1,52 @@
+.TH PATH 1 "December 2025" "OShell 1.0" "OShell Built-in Commands"
+.SH NAME
+path \- set the shell's command search path
+.SH SYNOPSIS
+.B path
+[\fIDIRECTORY\fR ...]
+.SH DESCRIPTION
+The
+.B path
+builtin replaces the shell's internal search path with the specified directories.
+When executing external commands, the shell searches these directories in order
+to find the command executable.
+.PP
+If no directories are provided, the search path is cleared, and the shell
+will not be able to execute external commands unless they are specified
+with absolute or relative paths.
+.PP
+Note: This is separate from the PATH environment variable. OShell maintains
+its own internal path list that defaults to /bin on startup.
+.SH ARGUMENTS
+.TP
+.I DIRECTORY
+One or more directory paths to search for commands.
+.SH EXAMPLES
+Set the search path to /bin and /usr/bin:
+.RS
+.nf
+$ path /bin /usr/bin
+.fi
+.RE
+.PP
+Clear the search path:
+.RS
+.nf
+$ path
+.fi
+.RE
+.PP
+After clearing, you must use full paths:
+.RS
+.nf
+$ path
+$ ls
+An error has occurred
+$ /bin/ls
+# works with full path
+.fi
+.RE
+.SH EXIT STATUS
+Returns 0 (always succeeds).
+.SH SEE ALSO
+.BR oshell (1)

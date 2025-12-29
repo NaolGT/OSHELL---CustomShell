@@ -1,0 +1,33 @@
+.TH UNSETENV 1 "December 2025" "OShell 1.0" "OShell Built-in Commands"
+.SH NAME
+unsetenv \- delete an environment variable
+.SH SYNOPSIS
+.B unsetenv
+.I NAME
+.SH DESCRIPTION
+The
+.B unsetenv
+builtin deletes an environment variable. After this command, the variable
+will no longer exist in the environment.
+.PP
+This command requires exactly one argument: the variable name to delete.
+.SH ARGUMENTS
+.TP
+.I NAME
+The name of the environment variable to delete.
+.SH EXAMPLES
+Delete the NAME variable:
+.RS
+.nf
+$ setenv NAME Girum
+$ unsetenv NAME
+$ echo $NAME
+
+.fi
+.RE
+.SH EXIT STATUS
+Returns 0 on success, 1 on error (e.g., wrong number of arguments or system error).
+.SH SEE ALSO
+.BR oshell (1),
+.BR env (1),
+.BR setenv (1)

@@ -1,0 +1,61 @@
+.TH ALIAS 1 "December 2025" "OShell 1.0" "OShell Built-in Commands"
+.SH NAME
+alias \- define or display command aliases
+.SH SYNOPSIS
+.B alias
+[\fINAME\fR[='\fIVALUE\fR'] ...]
+.SH DESCRIPTION
+The
+.B alias
+builtin defines or displays command aliases. An alias allows a string
+to be substituted for the first word of a command.
+.PP
+With no arguments, prints all defined aliases.
+.PP
+With one or more NAME arguments (without '='), prints the specified aliases.
+.PP
+With NAME='VALUE' arguments, defines new aliases or updates existing ones.
+.SH ARGUMENTS
+.TP
+.I NAME
+The name of the alias to display or define.
+.TP
+.I VALUE
+The command string to execute when the alias is used.
+.SH EXAMPLES
+Display all aliases:
+.RS
+.nf
+$ alias
+ll='ls \-l'
+la='ls \-la'
+.fi
+.RE
+.PP
+Display a specific alias:
+.RS
+.nf
+$ alias ll
+ll='ls \-l'
+.fi
+.RE
+.PP
+Define a new alias:
+.RS
+.nf
+$ alias ll='ls \-l'
+$ ll
+# executes: ls \-l
+.fi
+.RE
+.PP
+Define multiple aliases at once:
+.RS
+.nf
+$ alias ll='ls \-l' la='ls \-la'
+.fi
+.RE
+.SH EXIT STATUS
+Returns 0 on success, 1 on error (e.g., alias not found when displaying).
+.SH SEE ALSO
+.BR oshell (1)

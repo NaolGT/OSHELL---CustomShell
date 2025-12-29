@@ -1,0 +1,20 @@
+total 748
+-rw------- 1 naol naol      0 Dec 23 13:42 gdm3-config-err-st9mPG
+-rw-r--r-- 1 naol naol     18 Dec 23 14:09 output.txt
+-rw-r--r-- 1 naol naol     12 Dec 23 14:00 out.txt
+drwx------ 5 root root   4096 Dec 23 13:48 snap-private-tmp
+drwx------ 3 root root   4096 Dec 23 13:42 systemd-private-aa886d8991ea4c6cbe0f5e5bf872b968-apache2.service-m0Joh7
+drwx------ 3 root root   4096 Dec 23 13:42 systemd-private-aa886d8991ea4c6cbe0f5e5bf872b968-bluetooth.service-wSI0NV
+drwx------ 3 root root   4096 Dec 23 13:42 systemd-private-aa886d8991ea4c6cbe0f5e5bf872b968-colord.service-ozAJp7
+drwx------ 3 root root   4096 Dec 23 13:42 systemd-private-aa886d8991ea4c6cbe0f5e5bf872b968-ModemManager.service-qmP2Dv
+drwx------ 3 root root   4096 Dec 23 13:42 systemd-private-aa886d8991ea4c6cbe0f5e5bf872b968-polkit.service-N7bKs4
+drwx------ 3 root root   4096 Dec 23 13:42 systemd-private-aa886d8991ea4c6cbe0f5e5bf872b968-power-profiles-daemon.service-H6Heuu
+drwx------ 3 root root   4096 Dec 23 13:42 systemd-private-aa886d8991ea4c6cbe0f5e5bf872b968-switcheroo-control.service-I9o6EE
+drwx------ 3 root root   4096 Dec 23 13:42 systemd-private-aa886d8991ea4c6cbe0f5e5bf872b968-systemd-logind.service-9kzWBW
+drwx------ 3 root root   4096 Dec 23 13:42 systemd-private-aa886d8991ea4c6cbe0f5e5bf872b968-systemd-oomd.service-jBHknx
+drwx------ 3 root root   4096 Dec 23 13:42 systemd-private-aa886d8991ea4c6cbe0f5e5bf872b968-systemd-resolved.service-J9eAbU
+drwx------ 3 root root   4096 Dec 23 13:42 systemd-private-aa886d8991ea4c6cbe0f5e5bf872b968-systemd-timesyncd.service-ANGD0L
+drwx------ 3 root root   4096 Dec 23 13:42 systemd-private-aa886d8991ea4c6cbe0f5e5bf872b968-upower.service-Du9b9o
+-rw-rw-r-- 1 naol naol 305631 Dec 23 13:48 unleash-backup-codeium-extension.json
+-rw-rw-r-- 1 naol naol 391216 Dec 23 13:48 unleash-repo-schema-v1-codeium-language-server.json
+drwxrwxr-x 2 naol naol   4096 Dec 23 13:47 vscode-typescript1000

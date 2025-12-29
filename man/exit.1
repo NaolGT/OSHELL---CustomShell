@@ -1,0 +1,38 @@
+.TH EXIT 1 "December 2025" "OShell 1.0" "OShell Built-in Commands"
+.SH NAME
+exit \- exit the shell
+.SH SYNOPSIS
+.B exit
+[\fIstatus\fR]
+.SH DESCRIPTION
+The
+.B exit
+builtin exits the shell with a specified status code. If no status is provided,
+the shell exits with the status of the last executed command.
+.PP
+The exit status must be a numeric value. If more than one argument is provided,
+an error message is printed and the command returns status 1 without exiting.
+.SH OPTIONS
+.TP
+.I status
+Optional numeric exit status. If omitted, the shell exits with the status
+of the last executed command ($?).
+.SH EXAMPLES
+Exit with status 0 (success):
+.RS
+.nf
+$ exit
+.fi
+.RE
+.PP
+Exit with status 3:
+.RS
+.nf
+$ exit 3
+.fi
+.RE
+.SH EXIT STATUS
+This command exits the shell, so it does not return. If an error occurs
+(e.g., too many arguments), it returns status 1 without exiting.
+.SH SEE ALSO
+.BR oshell (1)
