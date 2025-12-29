@@ -1,15 +1,5 @@
 # OSHELL Project
 
-## Group Members
-
-1. Naol Girma - 3113/16
-2. Eyuel Mesfin - 2077/16
-3. Henok Lema - 2398/16
-4. Henok Befikadu - 2392/16
-5. Kibreab Sisay - 2597/16
-6. Yohanna Desta - 3916/16
-7. Yohannes Tadelew - 3939/16
-
 ## Project Description
 
 OSHELL is a custom shell implementation written in C. It provides a command-line interface for interacting with the operating system, supporting both interactive usage and batch processing of commands from a file. The shell is designed to mimic standard shell behaviors while including specific features for process management, environment control, and command parsing.
